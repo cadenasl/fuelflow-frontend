@@ -1,14 +1,13 @@
-import { useState } from 'react'
-
-import DeliverySummary from './features/deliveries/DeliverySummary';
+import DeliveryDashboard from './features/deliveries/DeliveryDashboard';
 import './App.css'
+import Deliveries from './data/deliveries';
 
 function App() {
-  const [count, setCount] = useState(0)
+
 
   return (
     <>
-      <DeliverySummary deliveries={[]} />
+       <DeliveryDashboard deliveries={Deliveries} />
     </>
   )
 }

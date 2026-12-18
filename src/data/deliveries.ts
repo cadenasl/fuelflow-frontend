@@ -1,6 +1,6 @@
 import type { Delivery } from '../types/delivery';
 
-export const Deliveries: Delivery[] = [
+const Deliveries: Delivery[] = [
     {
         id: 'DEL-001',
         driver: 'James Wilson',
@@ -42,3 +42,5 @@ export const Deliveries: Delivery[] = [
         status: 'In Transit'
     }
 ];
+
+export default Deliveries;

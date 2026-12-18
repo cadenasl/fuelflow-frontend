@@ -10,9 +10,7 @@ export default function DeliverySummary({ deliveries }: DeliverySummaryProps) {
     const inTransitCount = deliveries.filter(
         (delivery) => delivery.status === 'In Transit'
     ).length;
-    const deliveredCount = deliveries.filter(
-        (delivery) => delivery.status === 'Delivered'
-    ).length;
+    const deliveredCount = deliveries.length;
     const delayedCount = deliveries.filter(
         (delivery) => delivery.status === 'Delayed'
     ).length;
