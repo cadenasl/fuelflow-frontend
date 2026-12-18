@@ -5,7 +5,7 @@ interface DeliveryTableProps {
     deliveries: Delivery[];
 }
 
-export function DeliveryTable({ deliveries }: DeliveryTableProps) {
+const DeliveryTable = ({ deliveries }: DeliveryTableProps) => {
     return (
         <table>
             <thead>
@@ -26,3 +26,5 @@ export function DeliveryTable({ deliveries }: DeliveryTableProps) {
         </table>
     );
 }
+
+export default DeliveryTable;
