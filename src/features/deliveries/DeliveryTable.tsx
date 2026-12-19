@@ -18,11 +18,18 @@ const DeliveryTable = ({ deliveries }: DeliveryTableProps) => {
                     <th>Status</th>
                 </tr>
             </thead>
-            <tbody>
-                {deliveries.map((delivery) => (
-                    <DeliveryRow key={delivery.id} delivery={delivery} />
-                ))}
-            </tbody>
+             {deliveries.length === 0 ? (
+        <tr>
+            <td colSpan={6}>No deliveries found.</td>
+        </tr>
+    ) : (
+        deliveries.map((delivery) => (
+            <DeliveryRow
+                key={delivery.id}
+                delivery={delivery}
+            />
+        ))
+    )}
         </table>
     );
 }
